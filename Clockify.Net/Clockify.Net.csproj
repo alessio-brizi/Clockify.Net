@@ -9,7 +9,7 @@
     <Authors>Morasiu</Authors>
     <Company>Astro Panda Studios, LLC</Company>
     <PackageReleaseNotes>See CHANGELOG.md</PackageReleaseNotes>    
-    <LangVersion>latest</LangVersion>
+    <LangVersion>preview</LangVersion>
     <Nullable>enable</Nullable>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
